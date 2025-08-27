@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harsh Rathore — Resume Review, Makeovers & Interview Prep</title>
+  <meta name="description" content="Free resume review + paid Resume & LinkedIn Makeover (₹3,999) and Interview Prep Sprint (₹2,999). Transparent pricing. Instant booking." />
+  <link rel="canonical" href="https://harshrathore.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Harsh Rathore — Resume Review, Makeovers & Interview Prep" />
+  <meta property="og:description" content="Free resume review + paid Resume & LinkedIn Makeover (₹3,999) and Interview Prep Sprint (₹2,999). Transparent pricing. Instant booking." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harshrathore.com/" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Harsh Rathore — Resume Review, Makeovers & Interview Prep" />
+  <meta name="twitter:description" content="Free resume review + paid Resume & LinkedIn Makeover (₹3,999) and Interview Prep Sprint (₹2,999). Transparent pricing. Instant booking." />
+  <meta name="twitter:image" content="/og-image.jpg" />
+
+  <!-- Fonts: Poppins (headings), Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#FAFAFA;
+      --text:#2C2C2C;
+      --accent:#1F6F63;
+      --border:#C0C0C0;
+      --muted:#5d5d5d;
+      --radius:14px;
+      --maxw:1120px;
+    }
+    html{scroll-behavior:smooth}
+    @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji"}
+    h1,h2,h3{font-family:Poppins, Inter, system-ui, sans-serif;line-height:1.2;margin:0 0 .5rem}
+    h1{font-size:clamp(1.8rem,4.5vw,2.6rem)}
+    h2{font-size:clamp(1.4rem,3.5vw,1.9rem)}
+    p{margin:.25rem 0 .75rem}
+    a{color:inherit}
+
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 16px}
+    .section{padding:56px 0}
+    .card{background:white;border:1px solid var(--border);border-radius:var(--radius);padding:20px}
+
+    .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip:focus{left:8px;top:8px;width:auto;height:auto;padding:8px 12px;background:#fff;border:2px solid var(--accent);border-radius:10px;z-index:10000}
+
+    /* Announcement Bar Marquee */
+    .announce {
+      position: relative;
+      overflow: hidden;
+      height: 44px;
+      background: rgba(31,111,99,.06);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+    }
+    .announce .marquee {
+      position: absolute;
+      white-space: nowrap;
+      will-change: transform;
+      left: 100%;
+      animation: marquee-left 10s linear infinite;
+      font-weight: 600;
+      color: var(--accent);
+      font-size: 1rem;
+      padding: 10px 0;
+      top: 0;
+      min-width: 100%;
+    }
+    @keyframes marquee-left {
+      0% { left: 100%; }
+      100% { left: -100%; }
+    }
+    @media (min-width: 700px) {
+      .announce .marquee { font-size: 1.08rem; animation-duration: 14s;}
+    }
+
+    /* Header & Hamburger Mobile Nav */
+    .site-header{position:sticky;top:0;z-index:1000;background:var(--bg);backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid rgba(0,0,0,0);transition:border-color .2s, box-shadow .2s}
+    .site-header.scrolled{border-bottom:1px solid var(--border);box-shadow:0 4px 14px rgba(0,0,0,.04)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{font-family:Poppins, Inter, sans-serif;font-weight:700}
+    .nav-links{display:flex;gap:18px;align-items:center}
+    .nav-links a{padding:8px;border-radius:10px;text-decoration:none}
+    .nav-links a:hover{background:rgba(0,0,0,.05)}
+    .cta-small{margin-left:8px}
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 2.2rem;
+      color: var(--accent);
+      cursor: pointer;
+      padding: 6px 12px;
+      line-height: 1;
+      z-index: 10001;
+    }
+    .mobile-nav {
+      display: none;
+      position: absolute;
+      top: 64px;
+      right: 16px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 6px 32px rgba(0,0,0,0.08);
+      z-index: 9999;
+      min-width: 160px;
+      animation: dropdownIn .28s cubic-bezier(.35,1.15,.65,1.05);
+    }
+    @keyframes dropdownIn {
+      from { opacity: 0; transform: translateY(-16px);}
+      to { opacity: 1; transform: translateY(0);}
+    }
+    .mobile-nav a {
+      display: block;
+      padding: 14px 20px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid var(--border);
+      transition: background .1s;
+    }
+    .mobile-nav a:last-child { border-bottom: none;}
+    .mobile-nav a:hover, .mobile-nav a:focus {
+      background: rgba(31,111,99,.07);
+      color: var(--accent);
+    }
+    .mobile-nav .btn {
+      margin: 8px 16px;
+      width: calc(100% - 32px);
+    }
+
+    @media (max-width: 700px) {
+      .nav-links { display: none !important; }
+      .hamburger { display: block; }
+      .site-header { height: 52px;}
+      .mobile-nav { top: 52px; }
+    }
+
+    /* Hero */
+    .hero{padding:48px 0 32px}
+    .hero-grid{display:grid;gap:18px}
+    .hero-sub{color:var(--muted)}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+    .trust{display:flex;flex-wrap:wrap;gap:12px;color:#3c3c3c;font-weight:600}
+    .trust span{display:inline-block;padding:6px 10px;border:1px dashed var(--border);border-radius:999px;background:#fff}
+    .hero-img-wrap{text-align:center;}
+    .hero-img{max-width:340px;width:100%;border-radius:18px;box-shadow:0 6px 24px rgba(31,111,99,0.11);margin:0 auto;}
+
+    /* Services */
+    .grid-3{display:grid;gap:16px}
+    .card h3{margin-bottom:.25rem}
+    .price{font-weight:800}
+    .muted{color:var(--muted);font-size:.95rem}
+    .bullets{margin:.25rem 0 .75rem;padding-left:18px}
+    .service-img{width:50px;height:50px;object-fit:contain;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 10px rgba(31,111,99,0.07);background:#f3fdfb;}
+
+    /* How */
+    .list-steps{counter-reset:step;display:grid;gap:12px}
+    .list-steps li{list-style:none;border-left:3px solid var(--accent);padding:10px 12px;background:#fff;border-radius:10px;border:1px solid var(--border)}
+    .how-img-wrap{text-align:center;margin-bottom:22px;}
+    .how-img{width:90px;height:auto;object-fit:contain;opacity:.9;}
+
+    /* Proof */
+    .wins{display:grid;gap:12px}
+    .wins .card{background:#ffffff}
+    .proof-img-wrap{text-align:center;margin-bottom:18px;}
+    .proof-img{max-width:160px;width:100%;object-fit:contain;opacity:.93;}
+
+    /* FAQ */
+    details{border:1px solid var(--border);border-radius:12px;padding:12px;background:#fff}
+    details+details{margin-top:10px}
+    summary{cursor:pointer;font-weight:700}
+    summary::-webkit-details-marker{display:none}
+    .faq-img-wrap{text-align:center;margin-bottom:18px;}
+    .faq-img{max-width:120px;width:100%;object-fit:contain;opacity:.93;}
+
+    /* Final CTA */
+    .cta-band{background:#ffffff;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    .cta-img-wrap{text-align:center;margin-bottom:16px;}
+    .cta-img{max-width:100px;width:100%;object-fit:contain;opacity:.97;}
+
+    /* Footer */
+    footer{font-size:.95rem;color:#3c3c3c}
+    footer .links{display:flex;gap:16px;flex-wrap:wrap}
+    .footer-img-wrap{text-align:center;margin-bottom:12px;}
+    .footer-img{max-width:75px;width:100%;object-fit:contain;opacity:.94;}
+
+    @media (min-width:700px){
+      .hero-grid{grid-template-columns:1.2fr .8fr;align-items:center}
+    }
+    @media (min-width:820px){
+      .grid-3{grid-template-columns:repeat(3,1fr)}
+    }
+    :target{scroll-margin-top:84px}
+
+.btn {
+  display: inline-block;
+  background: var(--accent, #1F6F63);
+  color: #fff !important;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  padding: 12px 20px;
+  font-size: 1rem;
+  text-decoration: none !important;
+  box-shadow: 0 2px 12px rgba(31,111,99,0.07);
+  margin: 3px 4px;
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+  letter-spacing: .2px;
+}
+.btn:hover, .btn:focus {
+  background: #19574f;
+  color: #fff !important;
+  text-decoration: none !important;
+}
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Harsh Rathore — Resume & Interview Services",
+    "url": "https://harshrathore.com/",
+    "areaServed": "IN",
+    "sameAs": ["https://instagram.com/theharshrathore"],
+    "email": "support@harshrathore.com",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Resume + LinkedIn Makeover",
+        "price": "3999",
+        "priceCurrency": "INR",
+        "url": "https://rzp.io/rzp/resume-and-linkedin-makeover",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "@type": "Offer",
+        "name": "Interview Prep Sprint",
+        "price": "2999",
+        "priceCurrency": "INR",
+        "url": "https://rzp.io/rzp/interview-prep-sprint-90-min",
+        "availability": "https://schema.org/InStock"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Announcement Bar with marquee -->
+<div class="announce" role="region" aria-label="Site announcement">
+  <span class="marquee" id="announce-marquee">🎯 Fast turnarounds this week. Free resume review now open.</span>
+</div>
+
+<!-- Header with hamburger for mobile -->
+<header class="site-header" id="top" role="banner">
+  <div class="container nav" aria-label="Primary">
+    <div class="brand" aria-label="Harsh Rathore – text logo">Harsh Rathore</div>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a class="btn cta-small" href="https://tally.so/r/w5J4AE" target="_blank" rel="noopener noreferrer" aria-label="Start Free Resume Review (opens in new tab)">Start Free Review</a>
+    </nav>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">&#9776;</button>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile menu">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="https://tally.so/r/w5J4AE" target="_blank" rel="noopener noreferrer" aria-label="Start Free Resume Review (opens in new tab)">Start Free Review</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero section" aria-labelledby="hero-heading">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="hero-heading">Get hired faster with a sharper resume & interview game</h1>
+        <p class="hero-sub">Free resume review + two focused services. Transparent pricing. Instant booking.</p>
+        <div class="cta-row" role="group" aria-label="Primary actions">
+          <a class="btn" href="https://tally.so/r/w5J4AE" target="_blank" rel="noopener noreferrer" aria-label="Start Free Resume Review (opens in new tab)">Start Free Review</a>
+          <a class="btn" href="https://rzp.io/rzp/resume-and-linkedin-makeover" target="_blank" rel="noopener noreferrer" aria-label="Buy Resume + LinkedIn Makeover for ₹3,999 on Razorpay (opens in new tab)">Buy: Resume + LinkedIn – ₹3,999</a>
+          <a class="btn" href="https://rzp.io/rzp/interview-prep-sprint-90-min" target="_blank" rel="noopener noreferrer" aria-label="Buy Interview Prep Sprint for ₹2,999 on Razorpay (opens in new tab)">Buy: Interview Sprint – ₹2,999</a>
+        </div>
+        <div class="trust" aria-label="Trust indicators">
+          <span>ATS-friendly</span>
+          <span>Actionable feedback</span>
+          <span>Fast delivery</span>
+        </div>
+      </div>
+      <div class="hero-img-wrap">
+        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=600&q=80"
+          alt="Professional reviewing resume on laptop" class="hero-img" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section" aria-labelledby="services-heading">
+    <div class="container">
+      <h2 id="services-heading">Services</h2>
+      <div class="grid-3" role="list">
+        <article class="card" role="listitem">
+          <img src="https://cdn-icons-png.flaticon.com/512/3474/3474367.png" alt="Resume review icon" class="service-img" loading="lazy" />
+          <h3>Free Resume Review <span class="price">(₹0)</span></h3>
+          <p>Upload your resume, get a 5-point action list within 24–48h.</p>
+          <p class="muted">No charge. Opt-in only. Limited slots weekly.</p>
+          <p><a class="btn" href="https://tally.so/r/w5J4AE" target="_blank" rel="noopener noreferrer" aria-label="Start Free Resume Review (opens in new tab)">Start Free Review</a></p>
+        </article>
+
+        <article class="card" role="listitem">
+          <img src="https://cdn-icons-png.flaticon.com/512/2983/2983810.png" alt="Resume and LinkedIn makeover icon" class="service-img" loading="lazy" />
+          <h3>Resume + LinkedIn Makeover <span class="price">(₹3,999)</span></h3>
+          <p>ATS resume (PDF+DOCX), LinkedIn rewrite, cover letter template — delivered in 3 days.</p>
+          <ul class="bullets">
+            <li>Keyword mapping</li>
+            <li>Impact bullets</li>
+            <li>Clean modern layout</li>
+          </ul>
+          <p><a class="btn" href="https://rzp.io/rzp/resume-and-linkedin-makeover" target="_blank" rel="noopener noreferrer" aria-label="Pay and book Resume + LinkedIn Makeover for ₹3,999 on Razorpay (opens in new tab)">Pay &amp; Book</a></p>
+        </article>
+
+        <article class="card" role="listitem">
+          <img src="https://cdn-icons-png.flaticon.com/512/1011/1011710.png" alt="Interview prep icon" class="service-img" loading="lazy" />
+          <h3>Interview Prep Sprint <span class="price">(₹2,999)</span></h3>
+          <p>45-min mock + 15-min debrief + custom STAR sheet. Recording optional.</p>
+          <ul class="bullets">
+            <li>Role-specific Qs</li>
+            <li>Live feedback</li>
+            <li>Take-home plan</li>
+          </ul>
+          <p><a class="btn" href="https://rzp.io/rzp/interview-prep-sprint-90-min" target="_blank" rel="noopener noreferrer" aria-label="Pay and book Interview Prep Sprint for ₹2,999 on Razorpay (opens in new tab)">Pay &amp; Book</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how" class="section" aria-labelledby="how-heading">
+    <div class="container">
+      <h2 id="how-heading">How it works</h2>
+      <div class="how-img-wrap">
+        <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Process illustration" class="how-img" loading="lazy" />
+      </div>
+      <ol class="list-steps">
+        <li><strong>Pick a service</strong> (or start with a free review).</li>
+        <li>If paid, complete payment on Razorpay → you’ll be redirected to booking to pick a slot.</li>
+        <li>Show up prepared; get concrete outcomes within 24–72h.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Proof / Outcomes -->
+  <section class="section" aria-labelledby="proof-heading">
+    <div class="container">
+      <h2 id="proof-heading">Outcomes</h2>
+      <div class="proof-img-wrap">
+        <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png" alt="Success outcomes illustration" class="proof-img" loading="lazy" />
+      </div>
+      <div class="wins">
+        <div class="card">“From no callbacks → 3 interviews in 10 days.”</div>
+        <div class="card">“Reframed bullets → 18% more recruiter replies.”</div>
+        <div class="card">“Mock to offer → cracked 2 final rounds.”</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section" aria-labelledby="faq-heading">
+    <div class="container">
+      <h2 id="faq-heading">FAQ</h2>
+      <div class="faq-img-wrap">
+        <img src="https://cdn-icons-png.flaticon.com/512/545/545705.png" alt="FAQ illustration" class="faq-img" loading="lazy" />
+      </div>
+      <details>
+        <summary>How fast is delivery?</summary>
+        <p>Free review: 24–48h. Makeover: 3 days.</p>
+      </details>
+
+      <details>
+        <summary>Refunds?</summary>
+        <p>Full refund ≥24h before kickoff; after kickoff, pro-rata for undelivered scope.</p>
+      </details>
+
+      <details>
+        <summary>What files do I get?</summary>
+        <p>Resume PDF+DOCX, LinkedIn rewrite in Google Doc, cover letter template (Makeover).</p>
+      </details>
+
+      <details>
+        <summary>Recording privacy?</summary>
+        <p>Interview Sprint recording is optional; private share link if requested.</p>
+      </details>
+
+      <details>
+        <summary>Rescheduling?</summary>
+        <p>Free to reschedule ≥12h before.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Final CTA Band -->
+  <section class="cta-band section" aria-labelledby="cta-heading">
+    <div class="container">
+      <h2 id="cta-heading">Ready to move faster?</h2>
+      <div class="cta-img-wrap">
+        <img src="https://cdn-icons-png.flaticon.com/512/1042/1042356.png" alt="Ready for next step illustration" class="cta-img" loading="lazy" />
+      </div>
+      <div class="cta-row" role="group" aria-label="Final actions">
+        <a class="btn" href="https://tally.so/r/w5J4AE" target="_blank" rel="noopener noreferrer" aria-label="Start Free Resume Review (opens in new tab)">Start Free Review</a>
+        <a class="btn" href="https://rzp.io/rzp/resume-and-linkedin-makeover" target="_blank" rel="noopener noreferrer" aria-label="Buy Resume + LinkedIn Makeover for ₹3,999 on Razorpay (opens in new tab)">Buy Makeover ₹3,999</a>
+        <a class="btn" href="https://rzp.io/rzp/interview-prep-sprint-90-min" target="_blank" rel="noopener noreferrer" aria-label="Buy Interview Prep Sprint for ₹2,999 on Razorpay (opens in new tab)">Buy Interview ₹2,999</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer / Contact -->
+<footer id="contact" class="section" role="contentinfo">
+  <div class="container">
+    <h2>Contact</h2>
+    <div class="footer-img-wrap">
+      <img src="https://cdn-icons-png.flaticon.com/512/2099/2099058.png" alt="Contact illustration" class="footer-img" loading="lazy" />
+    </div>
+    <div class="links" aria-label="Contact links">
+      <a href="mailto:support@harshrathore.com" aria-label="Email support at support@harshrathore.com">support@harshrathore.com</a>
+      <a href="https://instagram.com/theharshrathore" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram profile @theharshrathore (opens in new tab)">@theharshrathore</a>
+    </div>
+    <p class="muted" style="margin-top:8px">Full refund if canceled ≥24h before kickoff; after kickoff, pro-rata for undelivered scope.</p>
+    <p style="margin-top:16px">&copy; <span id="year"></span> Harsh Rathore.</p>
+  </div>
+</footer>
+
+<script>
+  // Hamburger menu toggle
+  const hamburger = document.querySelector('.hamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  hamburger.addEventListener('click', function(e) {
+    e.stopPropagation();
+    const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+    hamburger.setAttribute('aria-expanded', String(!expanded));
+    mobileNav.style.display = !expanded ? 'block' : 'none';
+  });
+
+  // Close mobile nav on outside click or ESC
+  document.body.addEventListener('click', function(e) {
+    if (window.innerWidth <= 700 && mobileNav.style.display === 'block' && !mobileNav.contains(e.target) && e.target !== hamburger) {
+      hamburger.setAttribute('aria-expanded', 'false');
+      mobileNav.style.display = 'none';
+    }
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === "Escape" && mobileNav.style.display === 'block') {
+      hamburger.setAttribute('aria-expanded', 'false');
+      mobileNav.style.display = 'none';
+    }
+  });
+
+  // Infinite marquee: If text is shorter than container, duplicate it for seamless loop
+  window.addEventListener('DOMContentLoaded', function() {
+    const marquee = document.getElementById('announce-marquee');
+    const parent = marquee.parentElement;
+    if (marquee.scrollWidth < parent.offsetWidth) {
+      marquee.textContent += "   " + marquee.textContent;
+    }
+  });
+
+  // Sticky header shadow on scroll
+  (function(){
+    const header = document.querySelector('.site-header');
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 4);
+    onScroll();
+    window.addEventListener('scroll', onScroll, {passive:true});
+  })();
+
+  // Dynamic year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Preserve booking params if this page is ever used to open cal.com links
+  (function(){
+    const params = new URLSearchParams(location.search);
+    const svc = params.get('service');
+    const ord = params.get('order');
+    if(!svc && !ord) return;
+    document.querySelectorAll('a[href^="https://cal.com"]').forEach(a => {
+      const u = new URL(a.href);
+      if (svc && !u.searchParams.get('service')) u.searchParams.set('service', svc);
+      if (ord && !u.searchParams.get('order')) u.searchParams.set('order', ord);
+      a.href = u.toString();
+    });
+  })();
+</script>
+</body>
+</html>
